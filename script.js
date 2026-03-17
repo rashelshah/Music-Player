@@ -31,7 +31,7 @@ const songs = [
     name: "Daft Punk ft. Julian Casablancas",
     source:
       "songs/Song4.mp3",
-  },
+  }, 
   {
     title: "As It Was",
     name: "Harry Styles",
